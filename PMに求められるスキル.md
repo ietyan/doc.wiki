@@ -127,6 +127,13 @@ https://images-na.ssl-images-amazon.com/images/I/51DA5hUT0nL.jpg)
 #####BigQueryを自動で実行し、それをチャートでslackに流すことを自動化しました。↓のブログを参考。
 [まだBIツールで消耗してるの？ ~ サーバレス・KPI分析ダッシュボードをGAS + Slackで](http://blog.yamotty.com/entry/20161114/1479079800)
 
+#####アプリのストアレビューをいつでも見れるようにしておく
+
+[ストアのレビューをSlackに流せるサードパーティ製アプリまとめ](http://qiita.com/futabooo/items/f9103e03cea7a346ddce)
+
+#####Twitterで自社プロダクトについての検索結果をslackに流し込む。
+
+[Twitter 検索の結果を Google Drive のスプレッドシートに出力する (2016年春版)](https://blog.hika69.com/blog/2016/04/20/google-apps-script-v2/)
 
 ###その他
 ####インターネットが好き
