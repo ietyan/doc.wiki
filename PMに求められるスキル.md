@@ -39,7 +39,9 @@
 - (全般)生産性を上げる
     - GASやslackを使った業務の効率化
     - KPTを取り入れる
-
+- その他
+    - インターネットが好き
+    - 若い
 
 ##ブレイクダウン
 
@@ -126,6 +128,18 @@ https://images-na.ssl-images-amazon.com/images/I/51DA5hUT0nL.jpg)
 [まだBIツールで消耗してるの？ ~ サーバレス・KPI分析ダッシュボードをGAS + Slackで](http://blog.yamotty.com/entry/20161114/1479079800)
 
 
+###その他
+####インターネットが好き
+
+
+####若い
+
+新たなプラットフォームは若い女性から生まれやすい
+
+[mayのほのぼのブログ現役女子大生のリアルな心情。](http://riki64.hatenablog.com/)
+
+![](https://images-na.ssl-images-amazon.com/images/I/51JLkmgWP6L.jpg)
+[パリピ経済 パーティーピープルが市場を動かす](https://www.amazon.co.jp/%E3%83%91%E3%83%AA%E3%83%94%E7%B5%8C%E6%B8%88-%E3%83%91%E3%83%BC%E3%83%86%E3%82%A3%E3%83%BC%E3%83%94%E3%83%BC%E3%83%97%E3%83%AB%E3%81%8C%E5%B8%82%E5%A0%B4%E3%82%92%E5%8B%95%E3%81%8B%E3%81%99-%E6%96%B0%E6%BD%AE%E6%96%B0%E6%9B%B8-%E5%8E%9F%E7%94%B0-%E6%9B%9C%E5%B9%B3/dp/4106106647/ref=pd_sim_14_4?_encoding=UTF8&psc=1&refRID=GENYVNSJPJZKATMPNPWJ)
 
 
 ##参考リンク
