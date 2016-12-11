@@ -70,7 +70,8 @@
 ####マーケティング(プロダクトの意義 = 解決する課題の定義)
 
 
-![](https://images-na.ssl-images-amazon.com/images/I/412Z7VZFGDL._SX323_BO1,204,203,200_.jpg)
+![](
+https://images-na.ssl-images-amazon.com/images/I/51DA5hUT0nL.jpg)
 [バリュー・プロポジション・デザイン 顧客が欲しがる製品やサービスを創る](https://www.amazon.co.jp/%E3%83%90%E3%83%AA%E3%83%A5%E3%83%BC%E3%83%BB%E3%83%97%E3%83%AD%E3%83%9D%E3%82%B8%E3%82%B7%E3%83%A7%E3%83%B3%E3%83%BB%E3%83%87%E3%82%B6%E3%82%A4%E3%83%B3-%E9%A1%A7%E5%AE%A2%E3%81%8C%E6%AC%B2%E3%81%97%E3%81%8C%E3%82%8B%E8%A3%BD%E5%93%81%E3%82%84%E3%82%B5%E3%83%BC%E3%83%93%E3%82%B9%E3%82%92%E5%89%B5%E3%82%8B-%E3%82%A2%E3%83%AC%E3%83%83%E3%82%AF%E3%82%B9%E3%83%BB%E3%82%AA%E3%82%B9%E3%82%BF%E3%83%BC%E3%83%AF%E3%83%AB%E3%83%80%E3%83%BC/dp/4798140562/ref=pd_sim_14_1?_encoding=UTF8&psc=1&refRID=66HVRS3AG026K20T85HX)
 
 ####マーケティング(いかに顧客をプロダクトに呼び込むか)
